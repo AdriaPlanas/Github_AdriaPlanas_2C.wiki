@@ -1,6 +1,11 @@
 # Welcome to the Github_AdriaPlanas_2C wiki!
 
-In this wiki there is information about some of the most popular artistic creations in our history. I have listed them below by chronological order
+
+![Texto alternativo](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg/1280px-Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg)
+
+
+
+In this wiki there is information about some of the most popular artistic creations from the Post-Impressionism. I have listed them below by chronological order:
 
 
 
@@ -10,16 +15,15 @@ In this wiki there is information about some of the most popular artistic creati
 
 
 
-+ [Rain, Steam and Speed][rainstreamandspeed] by J. M. W. Turner (1844)
++ [The Card Players][thecardplayers] by Paul Cézanne (1894–1895)
 
-[rainstreamandspeed]: http:www.tuenlace.com
+[thecardplayers]: http:www.tuenlace.com
 
 
 
 + [Cartel de Le Chat Noir][chatnoir] by Théophile Alexandre Steinlen (1896)
 
 [chatnoir]: http:www.tuenlace.com
-
 
 
 
