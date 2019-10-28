@@ -11,7 +11,7 @@ In this wiki there is information about some of the most popular artistic creati
 
 + [The Spring][thespring] by Alfons Mucha (1896)
 
-[thespring]: http:www.tuenlace.com
+
 
 
 
