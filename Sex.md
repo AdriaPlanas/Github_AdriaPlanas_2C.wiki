@@ -14,58 +14,105 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ## Lyrics
 
 And I said what's up
+
 What you been thinking
+
 Cause you been staring at that roof so long
+
 I'd swear it's come alive
+
 And she spoke nine words
+
 And now were sinking
+
 But I can't find it in myself to want to lie
+
 To keep this thing from going down
 
+
 Cause that girl took my heart
+
 And I ain't want it back
+
 No
+
 I'm laying down my cards
 
+
 Cause you said it meant nothing
+
 And I should've kept my silence
+
 But I guess I'm too attached
+
 To my own pride to let you know
+
 That all these words meant nothing
+
 And I've always been this heartless
+
 And we were just having sex no I would never call it love
+
 But love
 
+
 Oh no I think I'm catching feelings and I
+
 Don't know if this is empathy I feel just
+
 Hold on remember why you said this was the last time
+
 Woah
+
 So I guess it's
+
 Let die to let live
+
 
 And what's good
+
 When both choices I've got
+
 Have us staring down the barrel
+
 To the bullets I can't stop
+
 And so I stand off
+
 Like indecisions kevlar
+
 Till this fear of feeling stops and I'm done
+
 But you
 
+
 No I don't know how to forget you
+
 
 Cause that girl took my heart
+
 And I ain't want it back no
+
 A bulletproof restart
 
+
 Oh no I think I'm catching feelings and I
+
 Don't know if this is empathy I feel just
+
 Hold on remember why you said this was the last time
+
 Woah
+
 So I guess it's
+
 Let die to let live
 
+
 No I don't know how to forget you
+
 No I don't know how to forget you
+
 No I don't know how to forget you
+
 No I don't know how to forget you
