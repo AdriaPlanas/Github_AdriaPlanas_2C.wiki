@@ -9,7 +9,8 @@ Click the image to watch the music video!
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
-
++| + 
+--- | --- 
 [Sex](Sex)| 10 June 2016 
 [Drugs](Drugs) | 15 July 2016 
 [And](And) | 19 August 2016 
