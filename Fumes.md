@@ -1,6 +1,6 @@
 
 
-   "Fumes" is a remastered version of Fumes by The Eden Project from the Bipolar Paradise EP. It appears as the first track on the second disc of EDEN's sophomore EP ​i think you think too much of me (and the fifth track overall). Unlike the original version, the track features additional vocals from American rapper and singer-songwriter ​gnash.
+   "Fumes" is a remastered version of Fumes by The Eden Project from the Bipolar Paradise EP. It appears as the first track on the second disc of EDEN's sophomore EP ​"i think you think too much of me" (and the fifth track overall). Unlike the original version, the track features additional vocals from American rapper and singer-songwriter ​gnash.
 
 
 Click the image to listen the song!
