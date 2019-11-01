@@ -32,7 +32,7 @@ Name| Release date
 [Sex](Sex)| renders 
 [Drugs](Drugs) | 2 
 [and](and) | 2 
-[Rock + Roll](Rock + Roll) | 2 
+[Rock+Roll](Rock+Roll) | 2 
 [Fumes (ft. gnash](Fumes) | 2 
 [XO](XO) | 2 
 [Circles](Circles) | 2
