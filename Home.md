@@ -29,13 +29,13 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 Name| Release date 
 --- | --- 
-[Sex](Sex)| renders 
-[Drugs](Drugs) | 2 
-[and](and) | 2 
-[Rock+Roll](Rock+Roll) | 2 
-[Fumes (ft. gnash](Fumes) | 2 
-[XO](XO) | 2 
-[Circles](Circles) | 2
+[Sex](Sex)| 10 June 2016 
+[Drugs](Drugs) | 15 July 2016 
+[and](and) | 19 August 2016 
+[Rock+Roll](Rock+Roll) | 19 August 2016 
+[Fumes (ft. gnash](Fumes) | 19 August 2016 
+[XO](XO) | 19 August 2016 
+[Circles](Circles) | 19 August 2016
 
 
 ! [ ] ()
