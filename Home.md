@@ -14,6 +14,14 @@ Genre | Alternative, Indietronica, Indie pop |
 1 |
 
 
+Sex| renders | nicely
+Drugs | 2 | 3
+And | 2 | 3
+Rock + roll | 2 | 3
+Fumes (ft.gnash) | 2 | 3
+XO | 2 | 3
+Circles | 2 | 3
+
 + [The Spring](thespring) by Alfons Mucha (1896)
 
 
