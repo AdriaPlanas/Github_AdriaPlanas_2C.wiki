@@ -1,8 +1,8 @@
 
 
-   "Sex" is the first song and first single off of EDEN's sophomore EP ​"i think you think too much of me". It was released on 10 June 2016, accompanied by a music video.
+   "and" is the third song on EDEN's sophomore EP ​i think you think too much of me.
 
-   EDEN sings about a girl he catched feelings for despite not being anything between them and he tries to hide his true feelings.
+   This songs is one of his saddest ones. He sings about relationships: he has to stop trying so hard to keep the people in his life with him, when he clearly doesn’t have the time or commitment for them and when they clearly want to leave. He is trying to let go.
 
 Click the image to watch the music video!
 
@@ -13,59 +13,24 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ## Lyrics
 
-And I said what's up
-What you been thinking
-Cause you been staring at that roof so long
-I'd swear it's come alive
-And she spoke nine words
-And now were sinking
-But I can't find it in myself to want to lie
-To keep this thing from going down
+And this is just another sad song
+I can't deny that I've been needing one
+And that the world is always at fault
+And we did nothing, how did we do wrong?
+And I've been thinking that when we thought
+The world would break us that we weren't wrong
+But it's just never been the world outside
+And sonder kinda has me terrified
 
-Cause that girl took my heart
-And I ain't want it back
-No
-I'm laying down my cards
+And I'm so sorry I can't find the time
+Spent all my days over preoccupied
+And I've been thinking bout how I'd react
+If you were me and I was ghosted out
+And I know I should try more
+But I've been so caught in my own small shit that I can't see
+Past the nothing around me, yeah
 
-Cause you said it meant nothing
-And I should've kept my silence
-But I guess I'm too attached
-To my own pride to let you know
-That all these words meant nothing
-And I've always been this heartless
-And we were just having sex no I would never call it love
-But love
-
-Oh no I think I'm catching feelings and I
-Don't know if this is empathy I feel just
-Hold on remember why you said this was the last time
-Woah
-So I guess it's
-Let die to let live
-
-And what's good
-When both choices I've got
-Have us staring down the barrel
-To the bullets I can't stop
-And so I stand off
-Like indecisions kevlar
-Till this fear of feeling stops and I'm done
-But you
-
-No I don't know how to forget you
-
-Cause that girl took my heart
-And I ain't want it back no
-A bulletproof restart
-
-Oh no I think I'm catching feelings and I
-Don't know if this is empathy I feel just
-Hold on remember why you said this was the last time
-Woah
-So I guess it's
-Let die to let live
-
-No I don't know how to forget you
-No I don't know how to forget you
-No I don't know how to forget you
-No I don't know how to forget you
+But I've been trying really fuckin' hard not to try so hard
+Really fuckin' hard to just let go
+Really fuckin' hard not to try so hard
+And realize I've nowhere left to go
