@@ -42,7 +42,7 @@ Name| Release date
 
 <a href=http://www.iameden.eu/><strong>https://i.imgur.com/fEXvrdY.jpg</strong></a>
 
-[![Esta es una imagen de ejemplo](https://i.imgur.com/fEXvrdY.jpg)](www.iameden.eu)
+[!(https://i.imgur.com/fEXvrdY.jpg)](www.iameden.eu)
 
 + Hola
 
