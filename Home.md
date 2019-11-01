@@ -41,7 +41,7 @@ Name| Release date
 + EDEN has stated that the EP "is more of a realization than a journey", while also noting that "the songs are all intertwined, but in different ways.
 
 
-Click on this image to visit EDEN's page.
++ Click on this image to visit EDEN's page.
 
 [![Hola](https://i.imgur.com/fEXvrdY.jpg)](http://www.iameden.eu/)
 
