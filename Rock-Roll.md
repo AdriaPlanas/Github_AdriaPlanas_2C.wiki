@@ -9,7 +9,7 @@
 Click the image to watch the music video!
 
 <a href="https://www.youtube.com/watch?v=geZ_5Ri7ANg
-" target="_blank"><img src="https://images.genius.com/94bd5581602fefbc2ab5fc72f640f200.500x500x1.jpg" 
+" target="_blank"><img src="https://www.stereofox.com/images/43417/resized/43418.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
