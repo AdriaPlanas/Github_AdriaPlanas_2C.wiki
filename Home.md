@@ -16,15 +16,13 @@ In this wiki you will a description about EDEN's EP called "**I Think You Think 
 " target="_blank"><img src="https://cdn.motor1.com/images/mgl/9AGxl/s1/gfg-style-kangaroo.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-+ [The Spring](Sex) by Alfons Mucha (1896)
 
-[Sex](Sex)
-[Drugs](Drugs)
-[and](and)
-[Rock + Roll](Rock + Roll)
-[Fumes](Fumes)
-[XO](XO)
-[Circles](Circles)
+
+
+
+
+
+
 
 ## Songs
 
@@ -32,12 +30,12 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 Name| Release date 
 --- | --- 
 [Sex](Sex)| renders 
-Drugs | 2 
-And | 2 
-Rock + roll | 2 
-Fumes (ft.gnash) | 2 
-XO | 2 
-Circles | 2
+[Drugs](Drugs) | 2 
+[and](and) | 2 
+[Rock + Roll](Rock + Roll) | 2 
+[Fumes (ft. gnash](Fumes) | 2 
+[XO](XO) | 2 
+[Circles](Circles) | 2
 
 
 ! [ ] ()
