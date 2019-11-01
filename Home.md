@@ -26,14 +26,19 @@ Name| Release date
 --- | --- 
 [Sex](Sex)| 10 June 2016 
 [Drugs](Drugs) | 15 July 2016 
-[and](and) | 19 August 2016 
+[And](And) | 19 August 2016 
 [Rock+Roll](Rock+Roll) | 19 August 2016 
 [Fumes (ft. gnash](Fumes) | 19 August 2016 
 [XO](XO) | 19 August 2016 
 [Circles](Circles) | 19 August 2016
 
-## Information
+## Trivia
 
++ "And" was written in "a day or two" and became one of the fastest songs he produced.
++ Lorde who described "Sex" as "messy and emotional and twitchy and kind of in love and definitely as freaked out as that situation feels
++ Billboard live streamed "Drugs" on Facebook and released the single exclusively on their platform a day earlier than the worldwide release.
++ The songs "Fumes", "Circles" and "XO" are updated versions of songs released under his old alias The Eden Project. The remastered version of "Fumes" features a collaboration with American musician Gnash.
++ EDEN has stated that the EP "is more of a realization than a journey", while also noting that "the songs are all intertwined, but in different ways.
 
 
 Click on this image to visit EDEN's page.
