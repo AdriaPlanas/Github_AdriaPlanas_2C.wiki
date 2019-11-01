@@ -1,4 +1,4 @@
-
+[Go back](Home)	
 
    "and" is the third song on EDEN's sophomore EP ​"i think you think too much of me".
 
@@ -53,5 +53,5 @@ Really fuckin' hard not to try so hard
 
 And realize I've nowhere left to go
 
-[Go back](Home)	
+
 
