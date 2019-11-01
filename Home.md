@@ -38,7 +38,7 @@ Name| Release date
 [Circles](Circles) | 19 August 2016
 
 
-! [ ] (https://blog.dupontregistry.com/wp-content/uploads/2019/03/Giugiaro_Render_005.jpg)
+! [ xxx] (https://blog.dupontregistry.com/wp-content/uploads/2019/03/Giugiaro_Render_005.jpg)
 
 + Hola
 
