@@ -1,15 +1,13 @@
 
 
-   "Drugs" is the second song and second single off of EDEN's sophomore EP "​i think you think too much of me". It was released on 15 July 2016, accompanied by a music video.
-
-   As EDEN sings in his trademark apathetic tone, he creates the feeling of contradiction and confusion that comes from a difficult relationship.
+   rock + roll" is the fourth and final song on the first disc of EDEN's sophomore EP ​i think you think too much of me. It was released accompanied by a music video.
 
 
 
 Click the image to watch the music video!
 
-<a href="https://www.youtube.com/watch?v=IjZ75qI5BOk
-" target="_blank"><img src="https://vignette.wikia.nocookie.net/mcmxcv/images/8/8b/Drugs_cover_art.jpg/revision/latest?cb=20180222064738" 
+<a href="https://www.youtube.com/watch?v=geZ_5Ri7ANg
+" target="_blank"><img src="https://vignette.wikia.nocookie.net/mcmxcv/images/1/11/Rock_and_roll_cover_art.jpg/revision/latest?cb=20180222065942" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ## What's the meaning of the music video?
