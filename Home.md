@@ -22,7 +22,7 @@ Name| Release date
 [Drugs](Drugs) | 15 July 2016 
 [And](And) | 19 August 2016 
 [Rock+Roll](Rock+Roll) | 19 August 2016 
-[Fumes (ft. gnash](Fumes) | 19 August 2016 
+[Fumes (ft. gnash)](Fumes) | 19 August 2016 
 [XO](XO) | 19 August 2016 
 [Circles](Circles) | 19 August 2016
 
