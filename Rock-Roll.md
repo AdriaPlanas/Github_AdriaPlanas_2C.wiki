@@ -1,6 +1,6 @@
 
 
-   rock + roll" is the fourth and final song on the first disc of EDEN's sophomore EP ​i think you think too much of me. It was released accompanied by a music video.
+   "rock + roll" is the fourth and final song on the first disc of EDEN's sophomore EP ​"i think you think too much of me". It was released accompanied by a music video.
 
 
 
@@ -10,9 +10,6 @@ Click the image to watch the music video!
 " target="_blank"><img src="https://vignette.wikia.nocookie.net/mcmxcv/images/1/11/Rock_and_roll_cover_art.jpg/revision/latest?cb=20180222065942" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-## What's the meaning of the music video?
-The video is about a man whose girlfriend has cancer. The medication for cancer is too expensive and he can’t afford them with the job he’s working at all, so all day long he see’s how they were happy together and how she was well before. He wishes it can go back to that but he knows the harsh reality that it never will. This becomes obvious when you see her in the bed at home and not in a hospital because he can’t afford the care in a hospital.
-He buys the “drugs” hence the song name which refer to painkillers to numb her pain and to give her some type of enjoyment out of life because he knows her end is near, and so is his addiction or his own “drug” – her smile, which is what we last see in the video.
 
 ## Lyrics
 
