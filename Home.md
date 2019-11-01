@@ -4,7 +4,7 @@
 ![Texto alternativo](https://studiosol-a.akamaihd.net/uploadfile/letras/albuns/5/9/3/1/514641467205504.jpg)
 
 
-In this wiki you will find a description about EDEN's EP called "**I Think You Think Too Much Of Me**", which was released in 19/7/2016.
+In this wiki you will find tons of information about EDEN's EP called "**I Think You Think Too Much Of Me**", which was released in 19/7/2016.
 
 ## Information
 
