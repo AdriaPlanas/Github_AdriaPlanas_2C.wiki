@@ -17,10 +17,16 @@ In this wiki you will a description about EDEN's album called "I Think You Think
 
 
 
-Markdown | Less | Pretty
+Name| Release date | Pretty
 --- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+Sex| renders | nicely
+Drugs | 2 | 3
+And | 2 | 3
+Rock + roll | 2 | 3
+Fumes (ft.gnash) | 2 | 3
+XO | 2 | 3
+Circles | 2 | 3
+
 
 ! [ ] ()
 
