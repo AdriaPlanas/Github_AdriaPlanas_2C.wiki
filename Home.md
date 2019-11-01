@@ -12,12 +12,6 @@ In this wiki you will find a description about EDEN's EP called "**I Think You T
 + Genre: Alternative, Indietronica, Indie pop
 + Label: MCMXCV
 
-<a href="https://www.youtube.com/watch?v=xDvW7GFOpBY&list=RD9cAbp_plXNM&index=5
-" target="_blank"><img src="https://cdn.motor1.com/images/mgl/9AGxl/s1/gfg-style-kangaroo.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
-
-
 
 ## Songs
 
@@ -34,6 +28,7 @@ Name| Release date
 
 ## Trivia
 
++ EDEN's real name is Jonathon Ng.
 + "And" was written in "a day or two" and became one of the fastest songs he produced.
 + Lorde who described "Sex" as "messy and emotional and twitchy and kind of in love and definitely as freaked out as that situation feels
 + Billboard live streamed "Drugs" on Facebook and released the single exclusively on their platform a day earlier than the worldwide release.
@@ -46,7 +41,6 @@ Name| Release date
 [![Hola](https://i.imgur.com/fEXvrdY.jpg)](http://www.iameden.eu/)
 
 
-[enlace en línea](http://www.limni.net)	
 
 
 
