@@ -1,6 +1,6 @@
 
 
-   "Drugs" is the second song and second single off of EDEN's sophomore EP ​i think you think too much of me. It was released on 15 July 2016, accompanied by a music video.
+   "Drugs" is the second song and second single off of EDEN's sophomore EP "​i think you think too much of me". It was released on 15 July 2016, accompanied by a music video.
 
    As EDEN sings in his trademark apathetic tone, he creates the feeling of contradiction and confusion that comes from a difficult relationship.
 
