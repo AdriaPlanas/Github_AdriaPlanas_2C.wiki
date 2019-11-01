@@ -30,15 +30,15 @@ Circles | 2 | 3
 ## Songs
 
 
-Name| Release date | Pretty
+Name| Release date 
 --- | --- | ---
-Sex| renders | nicely
-Drugs | 2 | 3
-And | 2 | 3
-Rock + roll | 2 | 3
-Fumes (ft.gnash) | 2 | 3
-XO | 2 | 3
-Circles | 2 | 3
+Sex| renders 
+Drugs | 2 
+And | 2 
+Rock + roll | 2 
+Fumes (ft.gnash) | 2 
+XO | 2 
+Circles | 2
 
 
 ! [ ] ()
