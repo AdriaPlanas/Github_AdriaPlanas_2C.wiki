@@ -1,11 +1,11 @@
 # Welcome to the Github_AdriaPlanas_2C wiki!
 
 
-![Texto alternativo](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg/1280px-Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg)
+![Texto alternativo](https://studiosol-a.akamaihd.net/uploadfile/letras/albuns/5/9/3/1/514641467205504.jpg)
 
 
 
-In this wiki there is information about some of the most popular artistic creations from the Post-Impressionism. I have listed them below by chronological order:
+In this wiki you will a description about EDEN's album called "I Think You Think Too Much Of Me",
 
 
 
