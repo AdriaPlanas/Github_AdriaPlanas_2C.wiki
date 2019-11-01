@@ -1,6 +1,8 @@
-# Sex
 
-"sex" is the first song and first single off of EDEN's sophomore EP ​"i think you think too much of me". It was released on 10 June 2016, accompanied by a music video. EDEN sings about a girl he catched feelings for despite not being anything between them and he tries to hide his true feelings.
+
+   "Sex" is the first song and first single off of EDEN's sophomore EP ​"i think you think too much of me". It was released on 10 June 2016, accompanied by a music video.
+
+   EDEN sings about a girl he catched feelings for despite not being anything between them and he tries to hide his true feelings.
 
 Click the image to watch the music video!
 
@@ -8,16 +10,6 @@ Click the image to watch the music video!
 " target="_blank"><img src="https://i.ytimg.com/vi/LaSn9UYn34g/maxresdefault.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-
-+| + 
---- | --- 
-[Sex](Sex)| 10 June 2016 
-[Drugs](Drugs) | 15 July 2016 
-[And](And) | 19 August 2016 
-[Rock+Roll](Rock+Roll) | 19 August 2016 
-[Fumes (ft. gnash](Fumes) | 19 August 2016 
-[XO](XO) | 19 August 2016 
-[Circles](Circles) | 19 August 2016
 
 ## Lyrics
 
