@@ -17,7 +17,7 @@ In this wiki you will a description about EDEN's EP called "**I Think You Think 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
-
+![]()
 
 
 
@@ -38,7 +38,7 @@ Name| Release date
 [Circles](Circles) | 19 August 2016
 
 
-! [ ] ()
+! [ ] (https://blog.dupontregistry.com/wp-content/uploads/2019/03/Giugiaro_Render_005.jpg)
 
 + Hola
 
