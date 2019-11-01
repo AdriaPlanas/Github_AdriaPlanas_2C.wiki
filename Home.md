@@ -18,14 +18,20 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 + [The Spring](Sex) by Alfons Mucha (1896)
 
-
+[Sex](Sex)
+[Drugs](Drugs)
+[and](and)
+[Rock + Roll](Rock + Roll)
+[Fumes](Fumes)
+[XO](XO)
+[Circles](Circles)
 
 ## Songs
 
 
 Name| Release date 
 --- | --- 
-Sex| renders 
+[Sex](Sex)| renders 
 Drugs | 2 
 And | 2 
 Rock + roll | 2 
