@@ -10,8 +10,7 @@ In this wiki you will a description about EDEN's EP called "**I Think You Think 
 --- | --- | ---
 Release date | 19 August 2016 |
 Genre | Alternative, Indietronica, Indie pop |
-*Still* | 
-1 |
+
 
 |  | 
 --- | --- | ---
