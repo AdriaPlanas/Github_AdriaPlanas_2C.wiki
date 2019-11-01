@@ -4,7 +4,7 @@
 
    This songs is one of his saddest ones. He sings about relationships: he has to stop trying so hard to keep the people in his life with him, when he clearly doesn’t have the time or commitment for them and when they clearly want to leave. He is trying to let go.
 
-Click the image to watch the music video!
+Click the image to listen the song!
 
 <a href="https://www.youtube.com/watch?v=64PONBKPs0Y
 " target="_blank"><img src="https://images.genius.com/d55f6749a3ac693880eff928c548383c.500x500x1.jpg" 
