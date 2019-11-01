@@ -13,7 +13,8 @@ Genre | Alternative, Indietronica, Indie pop |
 *Still* | 
 1 |
 
-
+|  | 
+--- | --- | ---
 Sex| renders | nicely
 Drugs | 2 | 3
 And | 2 | 3
