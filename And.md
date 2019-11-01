@@ -6,8 +6,8 @@
 
 Click the image to watch the music video!
 
-<a href="https://www.youtube.com/watch?v=LaSn9UYn34g
-" target="_blank"><img src="https://i.ytimg.com/vi/LaSn9UYn34g/maxresdefault.jpg" 
+<a href="https://www.youtube.com/watch?v=64PONBKPs0Y
+" target="_blank"><img src="https://images.genius.com/d55f6749a3ac693880eff928c548383c.500x500x1.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
