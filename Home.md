@@ -12,16 +12,9 @@ In this wiki you will a description about EDEN's EP called "**I Think You Think 
 + Genre: Alternative, Indietronica, Indie pop
 + Label: MCMXCV
 
-
-|  | 
---- | --- | ---
-Sex| renders | nicely
-Drugs | 2 | 3
-And | 2 | 3
-Rock + roll | 2 | 3
-Fumes (ft.gnash) | 2 | 3
-XO | 2 | 3
-Circles | 2 | 3
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 + [The Spring](thespring) by Alfons Mucha (1896)
 
