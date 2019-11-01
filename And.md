@@ -1,6 +1,6 @@
 [Go back](Home)	
 
-   "and" is the third song on EDEN's sophomore EP ​"i think you think too much of me".
+   "And" is the third song on EDEN's sophomore EP ​"i think you think too much of me".
 
    This songs is one of his saddest ones. He sings about relationships: he has to stop trying so hard to keep the people in his life with him, when he clearly doesn’t have the time or commitment for them and when they clearly want to leave. He is trying to let go.
 
@@ -53,5 +53,5 @@ Really fuckin' hard not to try so hard
 
 And realize I've nowhere left to go
 
-
+[Go back](Home)	
 
