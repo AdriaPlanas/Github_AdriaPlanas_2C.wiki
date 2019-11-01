@@ -2,6 +2,8 @@
 
    "Fumes" is a remastered version of Fumes by The Eden Project from the Bipolar Paradise EP. It appears as the first track on the second disc of EDEN's sophomore EP ​"i think you think too much of me" (and the fifth track overall). Unlike the original version, the track features additional vocals from American rapper and singer-songwriter ​gnash.
 
+   He is desperate for his relationship to work, and tells himself everything is going work out and that time heals everything. He is trying to make it work “artificially” and doing things that seem romantic, with no passion behind it, but just to try and make it work
+
 
 Click the image to listen the song!
 
@@ -12,131 +14,112 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ## Lyrics
 
-So tell me this is who you are
+The morning light shines a lifeline
 
-They tell me I've got something more
+Escape is what I need
 
-And oh, you could be loved
+I should've listened last night, girl
 
-But I don't want the lights to find me when I'm dark and lost
+This is beyond belief
 
-But never on my own
+That we keep falling for the lure of
 
+Liquid confidence and lies
 
-Cos I just wanna swing like Sinatra
+And we skydive from walls we built
 
-Singing like I can't stop
+Dying just to feel alive
 
-Cos I could never rock like a Rolling Stone
 
-I just wanna live like the ones before, yeah
+On the way down screamin'
 
-And maybe I could play guitar like Hendrix
+Woah oh oh
 
-Or save the world or end it, and
+If all we have is time then we'll be alright (woah oh oh)
 
-Then maybe they'll remember me when I'm gone
+It's not much but it's better than nothing
 
-That's all I could ever want
+Woah oh oh
 
-That's all I want
+We're running on fumes but we'll make it through the night (woah oh oh)
 
+It's not love but it's better than dreaming
 
-So I got ten minutes to be all or nothing to
 
-Whoever wants to hear
+Oh I'm on fire
 
-And I got ten weeks of talking bullshit on repeat
+There's a burning in my bones and in my eyes
 
-'Til I'm burnt out and disappear
+These dreams, they're taking hold
 
-But I owe you nothing
+I just need time, time
 
-And I own my luck
 
-Oh, they said you'll never be alone again
+Building walls to burn them down
 
-But I don't think you understand me or what I fear
+Cannonballs to watch me drown
 
-But you could be loved
+You've got me lost in here and now
 
-But I don't want to lie to tell myself
+You've got me gone and lost and found
 
-I'm more than all the mistakes I've outrun
+We only hang in evenings
 
+And I don't know what I'm thinking
 
-Cos I'm only here for a minute
+But I know that I won't think it
 
-And I don't care what you say cos I know
+If I keep up with this thinking
 
-You're only here cos I'm winning
+All these dreams and all these plans
 
-But I can be my own kind of rock and roll, I
+We shared under the moonlight
 
-I don't really care if you say you don't fuck with me
+They're dreams and plans that I have
 
-And I can say what the fuck I want cos it's down to me
+I just don't know if you'll fit right
 
-And I got love for you even if you were doubting me
+When I leave in the morning
 
-Like oh my God, I just can't stop
+And I kiss you and say goodnight
 
+I kick myself until we kick it
 
-Cos I just wanna sing like Sinatra
+Should've told you goodbye
 
-With ethanol my soundtrack
+Coming home so late at night
 
-Cos I could never rock like a Rolling Stone
+With clothes covered in sand
 
-I wonder how it feels to burn out young, yeah
+I don't know just what I'm missing
 
-Cos I just wanna die before my heart fails
+But I'm doing what I can
 
-From heartbreak or cocktails and
+And if all we have is time then we will find
 
-Then maybe you'll cry once you know I'm gone
 
-That's all I could ever want
+Woah oh oh
 
-Oh, that's all I want, yeah
+If all we have is time then we'll be alright (woah oh oh)
 
+It's not much but it's better than nothing
 
-Cos I ain't scared of living
+Woah oh oh
 
-Does it get easier?
+We're running on fumes but we'll make it through the night (woah oh oh)
 
-No… yes, it gets easier
+It's not love but it's better than dreaming
 
-No I ain't scared of living
 
-Oh yeah?
+Woah oh oh
 
-No I ain't scared of living
+If all we have is time then we'll be alright (woah oh oh)
 
+It's not much but it's better than nothing
 
-Sex, drugs, and rock and roll, that's all I want
+Woah oh oh
 
-Cos it's all we've got
+We're running on fumes but we'll make it through the night (woah oh oh)
 
-What are we breathing for if we ain't living?
-
-What's under the words you know, that's all I want
-
-And I don't want your love
-
-I just wanna feel like I'm still living
-
-Something more than superficial is all I want
-
-And if there is no god
-
-I know the day I die, I lived through heaven
-
-Sex, drugs, and rock and roll, that's all I want
-
-And that I gave it hell
-
-And if it hurt, oh well
-
-At least that's living
+It's not love but it's better than dreaming
 
