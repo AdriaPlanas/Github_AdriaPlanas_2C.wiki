@@ -7,9 +7,10 @@
 
 In this wiki you will a description about EDEN's EP called "**I Think You Think Too Much Of Me**", which was released in 19/7/2016.
 
---- | --- | ---
-Release date | 19 August 2016 |
-Genre | Alternative, Indietronica, Indie pop |
+
++ Release date: 19 August 2016 
++ Genre: Alternative, Indietronica, Indie pop
++ Label: MCMXCV
 
 
 |  | 
