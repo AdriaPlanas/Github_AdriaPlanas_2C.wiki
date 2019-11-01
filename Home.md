@@ -5,7 +5,7 @@
 
 
 
-In this wiki you will a description about EDEN's album called "I Think You Think Too Much Of Me",
+In this wiki you will a description about EDEN's album called "I Think You Think Too Much Of Me", which was released in 19/7/2016.
 
 
 
@@ -13,17 +13,6 @@ In this wiki you will a description about EDEN's album called "I Think You Think
 
 
 
-
-
-+ [The Card Players][thecardplayers] by Paul Cézanne (1894–1895)
-
-[thecardplayers]: http:www.tuenlace.com
-
-
-
-+ [Cartel de Le Chat Noir][chatnoir] by Théophile Alexandre Steinlen (1896)
-
-[chatnoir]: http:www.tuenlace.com
 
 
 
