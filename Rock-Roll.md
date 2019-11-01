@@ -1,6 +1,6 @@
 
 
-   "rock + roll" is the fourth and final song on the first disc of EDEN's sophomore EP ​"i think you think too much of me". It was released accompanied by a music video.
+   "Rock + Roll" is the fourth and final song on the first disc of EDEN's sophomore EP ​"i think you think too much of me". It was released accompanied by a music video.
 
    This song tells us that all he wants in life is to live life to the fullest; and whether he dies while he’s young or lives to be old, it truly doesn’t matter to him as long as people respected what him and that he gave life everything he could.
 
@@ -143,3 +143,6 @@ And if it hurt, oh well
 
 At least that's living
 
+***
+
+[Go back](Home)	
