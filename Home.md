@@ -34,9 +34,7 @@ Name| Release date
 
 ## Information
 
-<a href=http://www.iameden.eu/><strong>https://blog.dupontregistry.com/wp-content/uploads/2019/03/Giugiaro_Render_005.jpg</strong></a>
 
-<a href=http://www.iameden.eu/><strong>https://i.imgur.com/fEXvrdY.jpg</strong></a>
 
 Click on this image to visit EDEN's page.
 
