@@ -16,7 +16,7 @@ In this wiki you will a description about EDEN's EP called "**I Think You Think 
 " target="_blank"><img src="https://cdn.motor1.com/images/mgl/9AGxl/s1/gfg-style-kangaroo.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-+ [The Spring](thespring) by Alfons Mucha (1896)
++ [The Spring](Sex) by Alfons Mucha (1896)
 
 
 
